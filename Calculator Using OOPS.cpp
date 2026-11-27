@@ -8,7 +8,7 @@ public:
 	
 	void input()
 	{
-		cout<<"======================================Basic CAlCULATOR USING OOPS in C++========================================="<<endl;
+		cout<<"===================Dev: ZARVETH</>========================Basic CAlCULATOR USING OOPS in C++========================================="<<endl;
 		cout<<"Enter the First Number: ";
 		cin>>num1;
 		
